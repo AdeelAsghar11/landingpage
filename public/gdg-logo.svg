@@ -1,0 +1,15 @@
+<svg width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g transform="translate(10, 10)">
+    {/* Left Chevron - Blue & Red */}
+    {/* Blue pill bottom-left */}
+    <rect x="25" y="85" width="80" height="34" rx="17" transform="rotate(-35 25 85)" fill="#4285F4" stroke="#202124" stroke-width="4"/>
+    {/* Red pill top-left */}
+    <rect x="42" y="45" width="80" height="34" rx="17" transform="rotate(35 42 45)" fill="#EA4335" stroke="#202124" stroke-width="4"/>
+
+    {/* Right Chevron - Green & Yellow */}
+    {/* Green pill top-right */}
+    <rect x="95" y="90" width="80" height="34" rx="17" transform="rotate(-35 95 90)" fill="#34A853" stroke="#202124" stroke-width="4"/>
+    {/* Yellow pill bottom-right */}
+    <rect x="78" y="130" width="80" height="34" rx="17" transform="rotate(35 78 130)" fill="#FBBC04" stroke="#202124" stroke-width="4"/>
+  </g>
+</svg>
